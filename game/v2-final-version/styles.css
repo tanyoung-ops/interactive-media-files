@@ -1,0 +1,122 @@
+body {
+  /* background-image: url("images/game-background.png"); */
+  font-family: "Epilouge`", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  background-color: #e4d8dc;
+  font-size: 25px;
+  height: auto;
+}
+
+h1 {
+  text-align: center;
+  font-family: "Nunito";
+  font-weight: 400;
+  font-style: normal;
+  font-size: 60px;
+  color: #603074;
+}
+
+h2 {
+  text-align: center;
+  font-family: "Epilouge`", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: #845798;
+  font-size: 15px;
+}
+.board {
+  padding: 5px;
+  border-style: dotted;
+  border-color: #912d71;
+  border-radius: 5px;
+  margin: auto;
+  background-color: rgb(245, 245, 243);
+}
+.wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  max-width: 400px;
+  margin: 50px auto;
+}
+.card {
+  width: 100px;
+  height: 130px;
+  perspective: 1000px;
+  cursor: pointer;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+}
+.card.flipped {
+  transform: rotateY(180deg);
+}
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #000;
+  font-size: 3rem;
+  font-weight: 800;
+  border-radius: 10px;
+}
+.card-front {
+  background-color: #fff;
+  transform: rotateY(180deg);
+}
+.card-back {
+  background-color: #916aa2;
+}
+
+.card:hover .card-back {
+  border-color: #9d1c5f;
+  border-radius: 10px;
+  border-style: solid;
+  color: pink;
+}
+.card-front img {
+  width: 70%;
+  height: 70%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+#gameOverContainer {
+  visibility: hidden;
+  opacity: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  top: 0;
+  left: 0;
+}
+#gameOverContainer.show {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 0.7s linear;
+  position: fixed;
+  background-color: #e0cfe0;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+}
+
+#gameOver {
+  color: #a873be;
+}
+
+h2 {
+  font-size: 3rem;
+}
+
+#timer.timer {
+  text-align: center;
+  font-size: 305x;
+  color: rgb(68, 7, 50);
+  font-family: "Nunito";
+}

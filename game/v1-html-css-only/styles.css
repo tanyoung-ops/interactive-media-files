@@ -3,18 +3,18 @@ body {
   font-family: "Epilouge`", system-ui;
   font-weight: 400;
   font-style: normal;
-  background-color: #e4d8dc;
+  background-color: #471046;
   font-size: 25px;
   height: auto;
 }
 
 h1 {
   text-align: center;
-  font-family: "Nunito";
+  font-family: "Sour Gummy";
   font-weight: 400;
   font-style: normal;
-  font-size: 60px;
-  color: #603074;
+  font-size: 64px;
+  color: #ffffff;
 }
 
 h2 {
@@ -24,6 +24,11 @@ h2 {
   font-style: normal;
   color: #845798;
   font-size: 15px;
+
+  /* h4 {
+    font-family: "Sour-Gummy`", system-ui;
+    color: #7d2b2b;
+  } */
 }
 .board {
   padding: 5px;
@@ -36,10 +41,17 @@ h2 {
 .wrapper {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
+
   gap: 10px;
-  max-width: 400px;
+  max-width: 500px;
   margin: 50px auto;
 }
+
+.instructions {
+  color: #000;
+  font-family: "Sour-Gummy`", system-ui;
+}
+
 .card {
   width: 100px;
   height: 130px;
@@ -71,7 +83,7 @@ h2 {
   transform: rotateY(180deg);
 }
 .card-back {
-  background-color: #916aa2;
+  background-color: #c1acc2;
 }
 
 .card:hover .card-back {
@@ -117,6 +129,6 @@ h2 {
 #timer.timer {
   text-align: center;
   font-size: 305x;
-  color: rgb(68, 7, 50);
+  color: rgb(255, 255, 255);
   font-family: "Nunito";
 }
