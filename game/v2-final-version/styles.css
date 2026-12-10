@@ -44,19 +44,23 @@ h2 {
   opacity: 98%;
   display: flex;
   flex-direction: row-reverse;
+  justify-content: space-around;
   border-style: solid;
   border-color: #912d71;
   border-radius: 5px;
+  padding: 40px;
   margin: auto;
   max-width: 1500px;
   background-color: rgb(245, 245, 243);
+  gap: 20px;
 }
+
 .wrapper {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 10px;
   max-width: 500px;
-  margin: 50px auto;
+  margin: 0px;
 }
 
 .instructions {
@@ -65,7 +69,7 @@ h2 {
   text-align: center;
   /* margin: 40px; */
   padding: 10px;
-  margin: 100px;
+  margin: 0px;
 }
 
 .card {

@@ -1,139 +1,117 @@
- 
- <!DOCTYPE html>
- <html lang="en">
- <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- fonts -->
 
+    <!-- Sour Gummy Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
 
-<!-- Sour Gummy Font -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
-
-
-
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css" />
 
     <title>Memory Match Game</title>
- </head>
- <body>
-<script src="script.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Memory Match</h1>
 
-
- </html>
-
-
-
-
- <div class="container">
-      <h1> Memory Match</h1>
-
-
-
-    <h2> Lets test your memory! </h2>
-
-      
+      <h2>Lets test your memory!</h2>
 
       <div class="board" id="board">
-
-
         <div class="instructions">
-                 <h3 class="timer" id="timer">Time remaining: 1:00</h3>
-                 
-          <h4>Instructions</h4> 
-          <p> It's simple! Find the match for each card before the timer runs out! Click on a card to begin</p>
+          <h3 class="timer" id="timer">Time remaining: 1:00</h3>
 
-          <br>
+          <h4>Instructions</h4>
+          <p>
+            It's simple! Find the match for each card before the timer runs out!
+            <br />
+            Click on a card to begin
+          </p>
 
+          <br />
+        </div>
+        <div class="wrapper" id="wrapper">
+          <div class="card">
+            <div class="card-front"></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="card">
+            <div class="card-front"></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="card">
+            <div class="card-front"></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="card">
+            <div class="card-front"></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="card">
+            <div class="card-front"></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="card">
+            <div class="card-front"></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="card">
+            <div class="card-front"></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="card">
+            <div class="card-front"></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="card">
+            <div class="card-front"></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="card">
+            <div class="card-front"></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="card">
+            <div class="card-front"></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="card">
+            <div class="card-front"></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="card">
+            <div class="card-front"></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="card">
+            <div class="card-front"></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="card">
+            <div class="card-front"></div>
+            <div class="card-back"></div>
+          </div>
+          <div class="card">
+            <div class="card-front"></div>
+            <div class="card-back"></div>
+          </div>
+        </div>
+      </div>
 
-        </div>
-      <div class="wrapper" id="wrapper">
-
-        
-     
-
-        <div class="card">
-          <div class="card-front"></div>
-          <div class="card-back"></div>
-        </div>
-        <div class="card">
-          <div class="card-front"></div>
-          <div class="card-back"></div>
-        </div>
-        <div class="card">
-          <div class="card-front"></div>
-          <div class="card-back"></div>
-        </div>
-        <div class="card">
-          <div class="card-front"></div>
-          <div class="card-back"></div>
-        </div>
-        <div class="card">
-          <div class="card-front"></div>
-          <div class="card-back"></div>
-        </div>
-        <div class="card">
-          <div class="card-front"></div>
-          <div class="card-back"></div>
-        </div>
-        <div class="card">
-          <div class="card-front"></div>
-          <div class="card-back"></div>
-        </div>
-        <div class="card">
-          <div class="card-front"></div>
-          <div class="card-back"></div>
-        </div>
-        <div class="card">
-          <div class="card-front"></div>
-          <div class="card-back"></div>
-        </div>
-        <div class="card">
-          <div class="card-front"></div>
-          <div class="card-back"></div>
-        </div>
-        <div class="card">
-          <div class="card-front"></div>
-          <div class="card-back"></div>
-        </div>
-        <div class="card">
-          <div class="card-front"></div>
-          <div class="card-back"></div>
-        </div>
-        <div class="card">
-          <div class="card-front"></div>
-          <div class="card-back"></div>
-        </div>
-        <div class="card">
-          <div class="card-front"></div>
-          <div class="card-back"></div>
-        </div>
-        <div class="card">
-          <div class="card-front"></div>
-          <div class="card-back"></div>
-        </div>
-        <div class="card">
-          <div class="card-front"></div>
-          <div class="card-back"></div>
-
-
-
-        </div>
-   
-        
-        </div>
-
-
-      
-  <div class="game-over-container" id="gameOverContainer">
-    <h2 class="gameOver"></h2>
-    <button class="restart" id="restart">Play Again</button>
-  </div>
-</div>
- </body>
- </html> 
+      <div class="game-over-container" id="gameOverContainer">
+        <h2 class="gameOver">Game Over</h2>
+        <button class="restart" id="restart">Play Again</button>
+      </div>
+    </div>
+  </body>
+</html>

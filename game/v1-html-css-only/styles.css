@@ -9,7 +9,6 @@ body {
   background-image: url("images/game-background.png");
   background-size: cover;
   background-position: center;
-  background-image: repeat;
   font-family: "Nunito";
   font-weight: 400;
   font-style: normal;
@@ -47,6 +46,9 @@ h2 {
   border-style: solid;
   border-color: #912d71;
   border-radius: 5px;
+  justify-content: space-around;
+  gap: 20px;
+  padding: 40px;
   margin: auto;
   max-width: 1500px;
   background-color: rgb(245, 245, 243);
@@ -56,7 +58,7 @@ h2 {
   grid-template-columns: repeat(4, 1fr);
   gap: 10px;
   max-width: 500px;
-  margin: 50px auto;
+  margin: 0px;
 }
 
 .instructions {
@@ -65,7 +67,7 @@ h2 {
   text-align: center;
   /* margin: 40px; */
   padding: 10px;
-  margin: 100px;
+  margin: 0px;
 }
 
 .card {
@@ -122,7 +124,7 @@ h2 {
 
 #timer.timer {
   text-align: center;
-  font-size: 305x;
+  font-size: 35px;
   color: #471046;
   font-family: "Nunito";
 }
