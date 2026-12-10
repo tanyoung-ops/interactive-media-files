@@ -22,6 +22,10 @@
     "images/icon7-GAME.png",
     "images/icon8-GAME.png",
   ]);
+
+  const flipSound = new Audio("audio/flipcard.mp3");
+  const matchSound = new Audio("audio/match.mp3");
+
   const cards = document.querySelectorAll(".card");
 
   let timer;
@@ -68,9 +72,9 @@
 
   function endGame(isWin) {
     gameOverMessage.textContent = isWin
-      ? "Congratulations! You won!"
-      : "You have failed!";
-    gameOverMessage.style.color = isWin ? "#752178" : "red";
+      ? "Congratulations! You actually won :D!"
+      : "Womp Womp...you have failed :(";
+    gameOverMessage.style.color = isWin ? "green" : "red";
     gameOverContainer.classList.add("show");
   }
 
@@ -87,11 +91,16 @@
         timerStarted = true;
       }
 
+      flipSound.play();
+      flipSound.currentTime = 0;
+
       card.classList.add("flipped");
       clickedCards.push(card);
 
       if (clickedCards.length === 2) {
         if (clickedCards[0].dataset.image === clickedCards[1].dataset.image) {
+          matchSound.play();
+          matchSound.currentTime = 0;
           clickedCards = [];
           matchedCards += 2;
           if (matchedCards === cards.length) {
@@ -108,4 +117,3 @@
     });
   });
 })();
-S;
