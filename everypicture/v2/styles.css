@@ -1,0 +1,242 @@
+/* no overlay styling yet */
+
+@keyframes changeColors {
+  0% {
+    color: #4d1288;
+  }
+
+  25% {
+    color: #4679d8;
+  }
+  50% {
+    color: #79b118;
+  }
+
+  75% {
+    color: #e0a677;
+  }
+  100% {
+    color: #ae196e;
+  }
+}
+
+h1 {
+  text-align: center;
+  font-family: "Syne Mono";
+  color: #000;
+  transition: color 0.3s ease;
+  margin-bottom: 50px;
+  margin-top: 40px;
+}
+
+h1:hover {
+  animation: changeColors 10s infinite alternate;
+}
+
+body {
+  background-color: grey;
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+:root {
+  --sliderwidth: ;
+}
+
+@keyframes moveSlider {
+  from {
+    left: 0;
+  }
+  to {
+    left: var(--sliderwidth);
+  }
+}
+.animate {
+  animation-name: moveSlider;
+  animation-duration: 20s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+#one {
+  width: 100%;
+  overflow-x: auto;
+  position: relative;
+  height: 600px;
+}
+#slider {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 200px;
+  transition: all 60s linear;
+}
+
+.slider {
+  display: flex;
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 600px;
+}
+
+.sliderpaused {
+  display: flex;
+  position: absolute;
+  top: 0;
+
+  height: 200px;
+}
+
+.slider div img {
+  height: 100%;
+  display: block;
+  margin-right: 20px;
+}
+
+#cheli-hover {
+  width: 480px;
+  height: 600px;
+  background-image: url("images/everypic-cheli-greyscale.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-bottom: 20px;
+  margin-right: 20px;
+}
+
+#cheli-hover:hover {
+  background-image: url("images/everypic-cheli.jpg");
+}
+
+#yadi-hover {
+  width: 480px;
+  height: 600px;
+  background-image: url("images/everypic-yadi-greyscale.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-bottom: 20px;
+  margin-right: 20px;
+}
+
+#yadi-hover:hover {
+  background-image: url("images/everypic-yadi.jpg");
+}
+
+#leelu-hover {
+  width: 480px;
+  height: 600px;
+  background-image: url("images/everypic-leelu-greyscale.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-bottom: 20px;
+  margin-right: 20px;
+}
+
+#leelu-hover:hover {
+  background-image: url("images/everypic-leelu.jpg");
+}
+
+#lou-hover {
+  width: 480px;
+  height: 600px;
+  background-image: url("images/everypic-lou-greyscale.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-bottom: 20px;
+  margin-right: 20px;
+}
+
+#lou-hover:hover {
+  background-image: url("images/everypic-lou.jpg");
+}
+
+#devon-hover {
+  width: 480px;
+  height: 600px;
+  background-image: url("images/everypic-devon-greyscale.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-bottom: 20px;
+  margin-right: 20px;
+}
+
+#devon-hover:hover {
+  background-image: url("images/everypic-devon.jpg");
+}
+
+.a,
+.b {
+  display: flex;
+  height: 100%;
+}
+
+footer {
+  background: rgb(56, 4, 105);
+  color: white;
+  font-family: "Syne Mono";
+  text-align: center;
+  margin-top: auto;
+}
+
+/* OVERLAY */
+.hidden {
+  visibility: hidden;
+  opacity: 0;
+}
+
+.showing {
+  visibility: showing;
+  opacity: 1;
+}
+
+.overlay {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.5);
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  transition-property: visibility, opacity;
+  transition-duration: 1s;
+  transition-timing-function: ease;
+  display: grid;
+  place-content: center;
+}
+
+.overlay article {
+  box-sizing: border-box;
+  background-color: #fff;
+  padding: 20px;
+  width: 60vw;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  position: relative;
+  box-shadow: 0px 0px 20px 0px #000000;
+}
+
+.overlay article img,
+.overlay article div {
+  width: 50%;
+}
+
+.corner {
+  font-size: 36px;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  color: tomato;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  outline: none;
+}
