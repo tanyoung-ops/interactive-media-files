@@ -2,21 +2,21 @@
 
 @keyframes changeColors {
   0% {
-    color: #4d1288;
+    color: #ae196e;
   }
 
   25% {
-    color: #4679d8;
+    color: #e0a677;
   }
   50% {
     color: #79b118;
   }
 
   75% {
-    color: #e0a677;
+    color: #4679d8;
   }
   100% {
-    color: #ae196e;
+    color: #4d1288;
   }
 }
 
@@ -25,8 +25,16 @@ h1 {
   font-family: "Syne Mono";
   color: #000;
   transition: color 0.3s ease;
-  margin-bottom: 50px;
   margin-top: 40px;
+  font-size: 50px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 50px;
+
+  font-family: "Syne Mono";
+  color: #000;
 }
 
 h1:hover {
@@ -178,7 +186,7 @@ body {
 }
 
 footer {
-  background: rgb(56, 4, 105);
+  background: rgb(21, 4, 37);
   color: white;
   font-family: "Syne Mono";
   text-align: center;
