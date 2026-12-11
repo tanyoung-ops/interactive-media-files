@@ -1,0 +1,108 @@
+h1,
+h2 {
+  text-align: center;
+  font-family: "Syne Mono";
+  color: rgb(56, 11, 99);
+}
+
+:root {
+  --sliderwidth: ;
+}
+
+@keyframes moveSlider {
+  from {
+    left: 0;
+  }
+  to {
+    left: var(--sliderwidth);
+  }
+}
+.animate {
+  animation-name: moveSlider;
+  animation-duration: 20s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+#one {
+  width: 100%;
+  overflow-x: auto;
+  position: relative;
+  height: 600px;
+}
+#slider {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 200px;
+  transition: all 60s linear;
+}
+
+.slider {
+  display: flex;
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 600px;
+}
+
+.sliderpaused {
+  display: flex;
+  position: absolute;
+  top: 0;
+
+  height: 200px;
+}
+
+.slider div img {
+  height: 100%;
+  display: block;
+  margin-right: 20px;
+}
+
+#yadi-hover {
+  width: 480px;
+  height: 600px;
+  background-image: url("images/everypic-yadi-greyscale.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-bottom: 20px;
+  margin-right: 20px;
+}
+
+#yadi-hover:hover {
+  background-image: url("images/everypic-yadi.jpg");
+}
+
+#leelu-hover {
+  width: 480px;
+  height: 600px;
+  background-image: url("images/everypic-leelu-greyscale.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-bottom: 20px;
+  margin-right: 20px;
+}
+
+#leelu-hover:hover {
+  background-image: url("images/everypic-leelu.jpg");
+}
+
+.a,
+.b {
+  display: flex;
+  height: 100%;
+}
+
+footer {
+  background: rgb(56, 4, 105);
+  color: white;
+  font-family: "Syne Mono";
+  text-align: center;
+}
